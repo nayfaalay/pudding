@@ -1,0 +1,166 @@
+/* Reset dasar */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffdf8;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #ffb3c1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+.navbar .logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #3a2e2e;
+}
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: #3a2e2e;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.navbar ul li a:hover {
+  color: #fff;
+}
+
+
+/* Header Judul */
+header#beranda {
+  background: linear-gradient(135deg, #ffe8d6, #ffd3c2, #ffb3c1);
+  text-align: center;
+  padding: 60px 20px;
+  color: #4a3b36;
+}
+header#beranda h1 {
+  margin: 0;
+  font-size: clamp(28px, 6vw, 56px);
+  text-shadow: 0 2px 8px rgba(255,179,193,0.3);
+}
+
+/* Section Umum */
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+.section h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #5b4840;
+}
+
+/* Menu Cards (10 item grid) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+.card {
+  background: #fff8e1;
+  border-radius: 12px;
+  padding: 20px;
+  width: 100%;
+  max-width: 240px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+}
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.card h3 {
+  margin: 12px 0 6px;
+}
+.price {
+  font-weight: bold;
+  margin: 8px 0;
+}
+.order-btn {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #ffb3c1;
+  color: #3a2e2e;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: backgroundd 0.2s ease;
+}
+.order-btn:hover {
+  background: #ff99aa;
+}
+
+/* Review Section */
+.reviews {
+  background: #faf3e0;
+  padding: 40px 20px;
+}
+.reviews h2 {
+  margin-bottom: 20px;
+}
+.review-card {
+  max-width: 500px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+.stars {
+  color: #ff9800;
+  font-size: 20px;
+  margin: 0;
+}
+.name {
+  font-style: italic;
+  margin-top: 10px;
+}
+
+/* Kontak */
+.contact-buttons {
+  margin-top: 20px;
+}
+.contact-buttons a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  background: #ffb3c1;
+  color: #3a2e2e;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: backgroundd 0.2s ease;
+}
+.contact-buttons a:hover {
+  background: #ff99aa;
+}
+
+/* Footer */
+footer {
+  background-color: #fff8e1;
+  color: #111110;
+  text-align: center;
+  padding: 20px;
+}
+footer p {
+  margin: 0;
+}
